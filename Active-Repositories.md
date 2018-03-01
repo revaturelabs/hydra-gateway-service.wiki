@@ -2,7 +2,7 @@ For services that will be merged from current Caliber and Assignforce services, 
 
 
 [Hydra Gateway Service  (Tony)](https://github.com/revaturelabs/hydra-gateway-service)<br>
-[Hydra Discovery Service (Hasanain -- caliber)](]https://github.com/revaturelabs/hydra-discovery-service)<br>
+[Hydra Discovery Service (Hasanain -- caliber)](https://github.com/revaturelabs/hydra-discovery-service)<br>
 [Hydra Address Service:(Shawn)](https://github.com/revaturelabs/hydra-address-service)<br>
 [Hydra Batch Service (Nick-just caliber)](https://github.com/revaturelabs/hydra-batch-service )<br>
 [Hydra Config Service(Michael!)](https://github.com/revaturelabs/hydra-config-service)<br>
