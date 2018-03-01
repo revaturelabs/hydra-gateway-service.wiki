@@ -1,7 +1,5 @@
 # Documentation Guidelines
 
-***
-
 In order to maintain consistent style and readability, some basic guidelines should be followed when adding to this documentation or managing links to other documentation. This will lead to a more professional appearance and presentation if/when displayed for presentation or by the next team to iterate on this.
 
 * The Gateway (Zuul) wiki will act as the head of the documentation and should have links to each of the other services and their documentation.
