@@ -5,4 +5,4 @@ This page and wiki will be the landing point and home for the wiki pages created
 What is Hydra?<br>
 
 * [Repositories](https://github.com/revaturelabs/hydra-gateway-service/wiki/Active-Repositories)
-* [Documentation Guidelines](https://github.com/revaturelabs/hydra-gateway-service/wiki/Documentation-Guide)
+* [Documentation Guidelines](https://github.com/revaturelabs/hydra-gateway-service/wiki/Documentation-Guidelines)
