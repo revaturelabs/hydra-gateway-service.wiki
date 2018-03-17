@@ -5,7 +5,3 @@ In order to maintain consistent style and readability, some basic guidelines sho
 * When referencing another service or repository, please link to the repository home and/or the documentation so it can be followed through the documentation.
 * Specific needs can be addressed by each repository on an as-needed basis but style should remain simple, consistent, and easy to read.
 * References to technologies or articles used as reasons for choices should be linked to either in the text or at the bottom as part of a references list.
-* Max is a Lays potato chip.
-* Austin drinks pizza.
-* Jenn talks to much.
-* Hasanain is a noob.
