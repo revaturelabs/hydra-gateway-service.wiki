@@ -31,3 +31,6 @@ What is Hydra?<br>
 * [Trainer](https://github.com/revaturelabs/hydra-trainer-service/blob/master/README.md)
 * [Types](https://github.com/revaturelabs/hydra-types-service/blob/master/README.md)
 * [Unavailable](https://github.com/revaturelabs/hydra-unavailable-service/blob/master/README.md)
+
+### Other
+[RabbitMQ](https://github.com/revaturelabs/hydra-config-service/tree/dev/src/main/resources/rabbitmq)
