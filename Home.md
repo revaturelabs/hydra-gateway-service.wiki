@@ -33,4 +33,4 @@ What is Hydra?<br>
 * [Unavailable](https://github.com/revaturelabs/hydra-unavailable-service/blob/master/README.md)
 
 ### Other
-[RabbitMQ](https://github.com/revaturelabs/hydra-config-service/tree/dev/src/main/resources/rabbitmq)
+* [RabbitMQ](https://github.com/revaturelabs/hydra-config-service/tree/dev/src/main/resources/rabbitmq)
