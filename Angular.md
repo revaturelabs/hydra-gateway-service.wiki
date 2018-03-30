@@ -1,6 +1,6 @@
-Angular 4 Jenkins Integration
+#Angular 4 Jenkins Integration
 
-Prerequisites
+##Prerequisites
 
 * [Install NodeJS](https://nodejs.org/en/download/package-manager/)
 
@@ -8,22 +8,14 @@ Prerequisites
 
 * [Add Push to Cloud Foundry Plugin (if using PCF as platform)](https://wiki.jenkins.io/display/JENKINS/Cloud+Foundry+Plugin)
 
-Configuration
+##Configuration
 
-Jenkins - Build Configuration: (assuming you have a setup project to build the application)
+1. Go to your build configuration on Jenkins: (assuming you have a setup project to build the application)
 
-Add a Pre Build step - select Execute Shell Script
+2. Add a Pre Build step - select Execute Shell Script
+![prebuild_image](https://drive.google.com/open?id=1V16Bj5EEUYlWRLMyOfrb_rL2sWbC9nGy)
 
-
-
-	
-
-
-
-
-
-
-Add the following script
+3. Add the following script
 
 Npm version - there to make sure you npm installed correctly (optional)
 Cd [client-side] - navigate to folder housing angular application. Not necessarily client-side *****
