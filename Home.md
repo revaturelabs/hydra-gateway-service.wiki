@@ -36,7 +36,7 @@ What is Hydra?<br>
 * [Jenkins](https://github.com/revaturelabs/hydra-gateway-service/wiki/Jenkins)
 * [Angular](https://github.com/revaturelabs/hydra-gateway-service/wiki/Angular)
 * [SonarQube](https://github.com/revaturelabs/hydra-gateway-service/wiki/SonarQube)
-* [RabbitMQ]()
+* [CloudAMQP]()
 * [Pivotal Cloud Config](https://github.com/revaturelabs/hydra-gateway-service/wiki/Pivotal-Cloud-Config)
 
 ### Other
