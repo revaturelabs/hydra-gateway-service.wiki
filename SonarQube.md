@@ -1,5 +1,5 @@
 SonarQube Jenkins integration
-![](C:\Users\Josh\Downloads\sonarimg\1.png)
+
 SonarQube is a code quality analysis tool.
 
 Prerequisites
