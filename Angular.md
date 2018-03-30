@@ -41,7 +41,7 @@
 
 #### 5. Add Post Build Step of pushing to PCF (platform for deployment)
 
-![cloudfoundry](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
+![postbuild_shell](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
 
 #### 6. Setup Push to Cloud Foundry
 
