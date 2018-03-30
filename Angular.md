@@ -14,9 +14,11 @@
 
 2. Add a Pre Build step - select Execute Shell Script
 
-![prebuild_image](https://drive.google.com/open?id=1kX8InjLiGvn7uFQ6hAryFpJiM0l6YB4E)
+
 
 3. Add the following script
+
+![prebuild_image]:https://drive.google.com/open?id=1kX8InjLiGvn7uFQ6hAryFpJiM0l6YB4E
 
 Npm version - there to make sure you npm installed correctly (optional)
 Cd [client-side] - navigate to folder housing angular application. Not necessarily client-side *****
