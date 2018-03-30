@@ -33,11 +33,11 @@ What is Hydra?<br>
 * [Unavailable](https://github.com/revaturelabs/hydra-unavailable-service/blob/master/README.md)
 
 ### Pipeline
-* [Jenkins]()
-* [Angular]()
-* [SonarQube]()
+* [Jenkins](https://github.com/revaturelabs/hydra-gateway-service/wiki/Jenkins)
+* [Angular](https://github.com/revaturelabs/hydra-gateway-service/wiki/Angular)
+* [SonarQube](https://github.com/revaturelabs/hydra-gateway-service/wiki/SonarQube)
 * [RabbitMQ]()
-* [Pivotal Cloud Config]()
+* [Pivotal Cloud Config](https://github.com/revaturelabs/hydra-gateway-service/wiki/Pivotal-Cloud-Config)
 
 ### Other
 * [RabbitMQ](https://github.com/revaturelabs/hydra-config-service/tree/dev/src/main/resources/rabbitmq)
