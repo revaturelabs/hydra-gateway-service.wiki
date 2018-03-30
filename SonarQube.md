@@ -1,12 +1,13 @@
-SonarQube Jenkins integration
+# SonarQube Jenkins integration
 
 SonarQube is a code quality analysis tool.
 
-Prerequisites
+## Prerequisites
 
 Plugins
 
 SonarQube Scanner for Jenkins
+
 https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins
 
 Http Request Plugin (For optional custom slack web-hooks) https://wiki.jenkins.io/display/JENKINS/HTTP+Request+Plugin
@@ -15,13 +16,16 @@ Configuration
 
 Jenkins - Global tool configuration
 Add SonarQube scanner
+
 ![](https://i.imgur.com/yx9QHHA.png)
 
 Jenkins - Configure System
 	Setup SonarQube servers
+
 ![](https://i.imgur.com/fEWkO3x.png)
 
-	Setup quality gates
+Setup quality gates
+
 ![](https://i.imgur.com/gLyPzUu.png)
 
 Build Configuration
