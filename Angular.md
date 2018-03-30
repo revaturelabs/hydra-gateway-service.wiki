@@ -14,11 +14,11 @@
 
 2. Add a Pre Build step - select Execute Shell Script
 
-[prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/add_prebuild.png)
+![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/add_prebuild.png)
 
 3. Add the following script
 
-![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild.png)
+![prebuild_script](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild.png)
 
 Npm version - there to make sure you npm installed correctly (optional)
 Cd [client-side] - navigate to folder housing angular application. Not necessarily client-side *****
