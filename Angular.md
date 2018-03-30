@@ -14,7 +14,7 @@
 
 2. Add a Pre Build step - select Execute Shell Script
 
-![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/add_prebuild.png)
+![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild_shell.png)
 
 3. Add the following script
 
@@ -31,19 +31,19 @@
 * cd .. (**CHECK NOTE**: navigate out to the client-side directory)
 * sudo npm install (**CHECK NOTE**: install all dependencies )
 * npm run build --prod ( builds and moves the built files into the appropriate folder within the spring boot application)
+**NOTE**: ALL ITEMS WITH **CHECK_NOTE** MUST BE RUN TOGETHER OR NOT AT ALL FOR THE BUILD TO WORK CORRECTLY. The purpose of these is to install node_modules in case new modules are added to the project or if you want to make a clean build
 
-Npm install uglifyjs-webpack-plugin - install / update the package to allow the angular package to work properly *****
-Npm run build --prod - command to create and build the angular project
-Cd .. - navigate back out of the client-side folder 
+4. Setup Build Configuration
 
-NOTE: lines with ***** need to be commented out after the initial run!!!!!
+![build](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/build.png)
 
-	Setup Build Configuration
+**Note**: not necessarily “spring-boot-server”. Replace with name of spring boot application
 
-	Note: not necessarily “spring-boot-server”. Replace with name of spring boot application
+5. Add Post Build Step of pushing to PCF (platform for deployment)
 
-	Add Post Build Step of pushing to PCF (platform for deployment)
+![cloudfoundry](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
 
+6. Setup Push to Cloud Foundry
 
-	Setup Push to Cloud Foundry
+![cloudfoundry](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/cloudfoundry.png)
 
