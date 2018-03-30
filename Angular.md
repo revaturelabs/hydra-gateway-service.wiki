@@ -2,11 +2,9 @@ Angular 4 Jenkins Integration
 
 Prerequisites
 
-Install NodeJS 
-https://nodejs.org/en/download/package-manager/
+* [Install NodeJS] (https://nodejs.org/en/download/package-manager/)
 
-Install webpack 
-https://webpack.js.org/guides/installation/
+* [Install webpack] (https://webpack.js.org/guides/installation/)
 
 Add Push to Cloud Foundry Plugin (if using PCF as platform)
 		https://wiki.jenkins.io/display/JENKINS/Cloud+Foundry+Plugin
