@@ -38,6 +38,6 @@ After you click the advanced button these extra settings will pop up. The applic
 
 In order to trigger a SonarQube build, add a post-build action to trigger a parameterized build on other projects.
 
-![SonarQube](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Jenkins/pasted image 0.png)
+![SonarQube](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Jenkins/pasted_image_0.png)
 
 Specify a predefined parameter for the branch to run the scan on.  Make sure this is the same branch you are building on in this build.  It is important to note that you can pass environment variables here as well.
