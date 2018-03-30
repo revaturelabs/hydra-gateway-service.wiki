@@ -15,19 +15,19 @@ Configuration
 
 Jenkins - Global tool configuration
 Add SonarQube scanner
-
+![](https://i.imgur.com/yx9QHHA.png)
 
 Jenkins - Configure System
 	Setup SonarQube servers
-
+![](https://i.imgur.com/fEWkO3x.png)
 
 	Setup quality gates
-
+![](https://i.imgur.com/gLyPzUu.png)
 
 Build Configuration
 
 Add “Execute SonarQube Scanner” as a build step with the appropriate analysis properties:
-
+![](https://i.imgur.com/cmBQetX.png)
 
 
 Code Quality
@@ -38,11 +38,11 @@ Reports
 
 Navigate to reports via the SonarQube dashboard!  These will be contained in the project specified in the previous steps.
 
-
+![](https://i.imgur.com/Mp1OfCA.png)
 
 You can also set up quality gates here for use in future scans
 
-
+![](https://i.imgur.com/WhfNegt.png)
 
 Triggering the Build
 
@@ -51,15 +51,16 @@ Add a post build action to a service and link it to the corresponding test!  Thi
 Parameters can be passed in via the build trigger to specify a branch to test on if setup in the sonar build.  An example of this is shown in the screenshot below:
 
 
+
 Slack Integration
 	
 	Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
 
-
+![](https://i.imgur.com/G5jL7Jx.png)
 
 Click the advanced, and use the following as an example of what to post to slack!
 
-
+![](https://i.imgur.com/BOA7D5n.png)
 
 Slack has some pretty thorough documentation on message formatting.  (This might be a good start!)  Environment variables are used to automatically add a name and number to the build text.
 
