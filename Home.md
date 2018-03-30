@@ -32,5 +32,12 @@ What is Hydra?<br>
 * [Types](https://github.com/revaturelabs/hydra-types-service/blob/master/README.md)
 * [Unavailable](https://github.com/revaturelabs/hydra-unavailable-service/blob/master/README.md)
 
+###Pipeline
+* [Jenkins]()
+* [Angular]()
+* [SonarQube]()
+* [RabbitMQ]()
+* [Pivotal Cloud Config]()
+
 ### Other
 * [RabbitMQ](https://github.com/revaturelabs/hydra-config-service/tree/dev/src/main/resources/rabbitmq)
