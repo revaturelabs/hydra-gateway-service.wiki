@@ -6,8 +6,7 @@ Prerequisites
 
 * [Install webpack](https://webpack.js.org/guides/installation/)
 
-Add Push to Cloud Foundry Plugin (if using PCF as platform)
-		https://wiki.jenkins.io/display/JENKINS/Cloud+Foundry+Plugin
+* [Add Push to Cloud Foundry Plugin (if using PCF as platform)](https://wiki.jenkins.io/display/JENKINS/Cloud+Foundry+Plugin)
 
 Configuration
 
