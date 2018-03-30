@@ -10,13 +10,13 @@
 
 ## Configuration
 
-1. Go to your build configuration on Jenkins: (assuming you have a setup project to build the application)
+##### 1. Go to your build configuration on Jenkins: (assuming you have a setup project to build the application)
 
-2. Add a Pre Build step - select Execute Shell Script
+##### 2. Add a Pre Build step - select Execute Shell Script
 
 ![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild_shell.png)
 
-3. Add the following script
+##### 3. Add the following script
 
 ![prebuild_script](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild.png)
 
@@ -33,17 +33,17 @@
 * npm run build --prod ( builds and moves the built files into the appropriate folder within the spring boot application)
 **NOTE**: ALL ITEMS WITH **CHECK_NOTE** MUST BE RUN TOGETHER OR NOT AT ALL FOR THE BUILD TO WORK CORRECTLY. The purpose of these is to install node_modules in case new modules are added to the project or if you want to make a clean build
 
-4. Setup Build Configuration
+##### 4. Setup Build Configuration
 
 ![build](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/build.png)
 
 **Note**: not necessarily “spring-boot-server”. Replace with name of spring boot application
 
-5. Add Post Build Step of pushing to PCF (platform for deployment)
+##### 5. Add Post Build Step of pushing to PCF (platform for deployment)
 
 ![cloudfoundry](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
 
-6. Setup Push to Cloud Foundry
+##### 6. Setup Push to Cloud Foundry
 
 ![cloudfoundry](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/cloudfoundry.png)
 
