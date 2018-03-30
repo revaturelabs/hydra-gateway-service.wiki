@@ -14,7 +14,7 @@
 
 #### 2. Add a Pre Build step - select Execute Shell Script
 
-![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild_shell.png)
+![prebuild_image](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
 
 #### 3. Add the following script
 
@@ -41,7 +41,7 @@
 
 #### 5. Add Post Build Step of pushing to PCF (platform for deployment)
 
-![postbuild_shell](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/postbuild_shell.png)
+![postbuild_shell](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/push_cf.png)
 
 #### 6. Setup Push to Cloud Foundry
 
