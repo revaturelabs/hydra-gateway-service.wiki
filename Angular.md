@@ -20,12 +20,18 @@
 
 ![prebuild_script](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/Angular/prebuild.png)
 
-Npm version - there to make sure you npm installed correctly (optional)
-Cd [client-side] - navigate to folder housing angular application. Not necessarily client-side *****
-Npm install - command to create and install all node modules as needed with the angular package *****
-Cd node_modules - navigate to the node_modules folder to make sure the next command installs the module in the correct context *****
-Sudo npm install --unsafe-perm -g node-sass - if you are running the first time you will need to run this command. This installs a node module that allows you to run npm install in all later builds (dependent on EC2 operating system) *****
-https://github.com/sass/node-sass/blob/f2df3d90093adcc10dfbbefc74d3e32cdba82d2c/TROUBLESHOOTING.md#cannot-find-module-rootinstalljs
+* cd [client-side] (not necessarily client-side, navigate to folder that houses angular project)
+* npm version - (optional, just to make sure npm is installed correctly)
+* rm -r node_modules (**CHECK NOTE**: if you want to get fresh dependencies)
+* rm package-lock.json (**CHECK NOTE**: if you want to get fresh dependencies)
+* mkdir node_modules (**CHECK NOTE**: create a new node_modules folder for new dependencies)
+* cd node_modules (**CHECK NOTE**: navigate into the node_modules folder)
+* sudo npm install --unsafe-perm node-sass (**CHECK NOTE**: install [node-sass](https://github.com/sass/node-sass/blob/f2df3d90093adcc10dfbbefc74d3e32cdba82d2c/TROUBLESHOOTING.md#cannot-find-module-rootinstalljs) which is required to npm install)
+* npm install uglifyjs-webpack-plugin (**CHECK NOTE**: install uglifyjs-webpack-plugin which is required to build)
+* cd .. (**CHECK NOTE**: navigate out to the client-side directory)
+* sudo npm install (**CHECK NOTE**: install all dependencies )
+* npm run build --prod ( builds and moves the built files into the appropriate folder within the spring boot application)
+
 Npm install uglifyjs-webpack-plugin - install / update the package to allow the angular package to work properly *****
 Npm run build --prod - command to create and build the angular project
 Cd .. - navigate back out of the client-side folder 
