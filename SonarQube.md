@@ -17,7 +17,7 @@ Http Request Plugin (For optional custom slack web-hooks) https://wiki.jenkins.i
 Jenkins - Global tool configuration
 Add SonarQube scanner
 
-![](https://i.imgur.com/yx9QHHA.png)
+![](/images/1.png)
 
 Jenkins - Configure System
 	Setup SonarQube servers
