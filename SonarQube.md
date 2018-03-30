@@ -58,7 +58,7 @@ Parameters can be passed in via the build trigger to specify a branch to test on
 
 ### Slack Integration
 	
-	Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
+Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
 
 ![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/8.png)
 
