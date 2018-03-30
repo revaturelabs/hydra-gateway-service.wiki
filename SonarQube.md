@@ -4,7 +4,7 @@ SonarQube is a code quality analysis tool.
 
 ## Prerequisites
 
-Plugins
+### Plugins
 
 SonarQube Scanner for Jenkins
 
@@ -12,7 +12,7 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jen
 
 Http Request Plugin (For optional custom slack web-hooks) https://wiki.jenkins.io/display/JENKINS/HTTP+Request+Plugin
 
-Configuration
+## Configuration
 
 Jenkins - Global tool configuration
 Add SonarQube scanner
@@ -28,17 +28,17 @@ Setup quality gates
 
 ![](https://i.imgur.com/gLyPzUu.png)
 
-Build Configuration
+### Build Configuration
 
 Add “Execute SonarQube Scanner” as a build step with the appropriate analysis properties:
 ![](https://i.imgur.com/cmBQetX.png)
 
 
-Code Quality
+### Code Quality
 
 Set up a quality gate where you indicate quality specifications for code.  In Jenkins, you can fail a build if it doesn’t meet the required specifications for this gate using the name of the gate.
 
-Reports
+### Reports
 
 Navigate to reports via the SonarQube dashboard!  These will be contained in the project specified in the previous steps.
 
@@ -48,7 +48,7 @@ You can also set up quality gates here for use in future scans
 
 ![](https://i.imgur.com/WhfNegt.png)
 
-Triggering the Build
+## Triggering the Build
 
 Add a post build action to a service and link it to the corresponding test!  This works well because we can abstain from a code analysis if the build fails if we so choose.  Additionally, the process can be reversed where the Sonar build triggers the actual build and the sonar build is triggered by a push to the repository.  The advantage of this is that the main build won’t even happen if the code analysis fails enforcing a certain code quality for the entire ecosystem.
 
@@ -56,7 +56,7 @@ Parameters can be passed in via the build trigger to specify a branch to test on
 
 
 
-Slack Integration
+### Slack Integration
 	
 	Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
 
