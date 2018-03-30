@@ -17,21 +17,21 @@ Http Request Plugin (For optional custom slack web-hooks) https://wiki.jenkins.i
 Jenkins - Global tool configuration
 Add SonarQube scanner
 
-![](/images/1.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/1.png)
 
 Jenkins - Configure System
 	Setup SonarQube servers
 
-![](https://i.imgur.com/fEWkO3x.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/2.png)
 
 Setup quality gates
 
-![](https://i.imgur.com/gLyPzUu.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/3.png)
 
 ### Build Configuration
 
 Add “Execute SonarQube Scanner” as a build step with the appropriate analysis properties:
-![](https://i.imgur.com/cmBQetX.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/6.png)
 
 
 ### Code Quality
@@ -42,11 +42,11 @@ Set up a quality gate where you indicate quality specifications for code.  In Je
 
 Navigate to reports via the SonarQube dashboard!  These will be contained in the project specified in the previous steps.
 
-![](https://i.imgur.com/Mp1OfCA.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/7.png)
 
 You can also set up quality gates here for use in future scans
 
-![](https://i.imgur.com/WhfNegt.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/5.png)
 
 ## Triggering the Build
 
@@ -58,13 +58,13 @@ Parameters can be passed in via the build trigger to specify a branch to test on
 
 ### Slack Integration
 	
-	Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
+Post the completed analysis on slack! For this install the incoming webhooks plugin to slack and get the link required for posting to a channel.  Next add a post-build action to the end of the Sonar job.  This will be a post request.
 
-![](https://i.imgur.com/G5jL7Jx.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/8.png)
 
 Click the advanced, and use the following as an example of what to post to slack!
 
-![](https://i.imgur.com/BOA7D5n.png)
+![](https://raw.githubusercontent.com/wiki/revaturelabs/hydra-gateway-service/images/SonarQube/9.png)
 
 Slack has some pretty thorough documentation on message formatting.  (This might be a good start!)  Environment variables are used to automatically add a name and number to the build text.
 
