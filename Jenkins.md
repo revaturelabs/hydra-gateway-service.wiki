@@ -38,6 +38,6 @@ After you click the advanced button these extra settings will pop up. The applic
 
 In order to trigger a SonarQube build, add a post-build action to trigger a parameterized build on other projects.
 
-
+![SonarQube](https://lh3.googleusercontent.com/7aBJDUHQWRn4eIhRhB89AnimjAnr29aBbnwDe0apP6U6VddICTwgEjmdbJsKYAIVUvVlrLAosNHZCr6ApTguXk1TCRUbt7tAj8b_LZbVFsXdImvobPzVck6z6HpffzIrEUBE0krG27hUyoBcmiTDY41lBqcrrbNdD-MerPIVnW6pNDzrXnTAihfXge4sBRAMuAo-2hPr5GnVscWymMRnm-ZC1dF83IMaVDB7OiBEZr2P-xbJouUeEVfXJveqOkVBnJizb51HD6AkbImr4Y30a5UOgAUIQUNelKPuI0NPvvuHEod2q0lMPCrAHWSfHYBbXYBc1F3CT3eMYBuXTgpm01z3h7-11j_6slLPJ0xioY3SBb58fQN2aPvu6OBQWvuk-_SiBWbZm_28U98f7GBUt_sqJl3vCjV6EEUDgt0pfQFtZsoEpUM88VRxOWHoqOSmUatkCvfoeGxmvVgIXK_jkEUDC4SF00x1yRvtKuY_07bQuJgPz_rHKHA2JCEyw5_jHA3gNBDJf6N-GQoAMn2oYyC3SG9SoOdr00ZwTm5m7MZ90iX0rXMQICbceDeORhO1ldgsPm5nraseekj8ARP7NJULwx6LStru17B_c6U=w1368-h582-no)
 
 Specify a predefined parameter for the branch to run the scan on.  Make sure this is the same branch you are building on in this build.  It is important to note that you can pass environment variables here as well.
