@@ -32,7 +32,7 @@ What is Hydra?<br>
 * [Types](https://github.com/revaturelabs/hydra-types-service/blob/master/README.md)
 * [Unavailable](https://github.com/revaturelabs/hydra-unavailable-service/blob/master/README.md)
 
-### Pipeline
+### Pipeline Documentation
 * [Jenkins](https://github.com/revaturelabs/hydra-gateway-service/wiki/Jenkins)
 * [Angular](https://github.com/revaturelabs/hydra-gateway-service/wiki/Angular)
 * [SonarQube](https://github.com/revaturelabs/hydra-gateway-service/wiki/SonarQube)
